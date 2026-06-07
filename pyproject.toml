@@ -1,0 +1,7 @@
+[project]
+name = "zlib-py"
+version = "0.1.0"
+description = "A toy implementation of zlib puff for fixed buffers for fun and profit"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
